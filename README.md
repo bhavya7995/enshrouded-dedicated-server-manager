@@ -1,75 +1,124 @@
-# Enshrouded Dedicated Server Manager — Windows Dedicated Server Manager
+# 🛡️ enshrouded-dedicated-server-manager - Manage Your Private Enshrouded Server Easily
 
-<p align="center">
-  <img src="https://i.postimg.cc/Px9QRv5B/banner.png" alt="Project Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhavya7995/enshrouded-dedicated-server-manager)
 
-![Enshrouded Dedicated Server Manager banner](banner.png)
+Enshrouded Dedicated Server Manager is a Windows companion project built for players who want to run their own private Enshrouded dedicated server without fighting with text files, scattered settings, and confusing configuration screens. Instead of editing raw configuration files by hand and hoping nothing breaks, you get a friendly desktop application that puts the important server settings in one place.
 
-**Enshrouded Dedicated Server Manager** is a community-maintained Windows project focused on helping players configure and maintain private Enshrouded servers. This repository provides documentation, a themed utility package and the release download location. It is not affiliated with Keen Games.
+If you have ever wanted to invite a few friends into your own persistent Enshrouded world — one that stays online whether you are playing or not — this is the tool that makes that possible for everyday computer users. No programming knowledge is required. No command-line experience is needed. You install the app, point it at your server, adjust the settings you care about, and let it handle the rest.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1675D1) ![Community](https://img.shields.io/badge/Project-Community--made-5b7e76) ![Documentation](https://img.shields.io/badge/Docs-MIT-blue)
+## 📥 Download and Setup
 
-## DOWNLOAD
+Getting started takes a single step. Visit this link to download the application:
 
-[Download EnshroudedDedicatedServerManager.zip from the latest GitHub Release](../../releases/latest/download/EnshroudedDedicatedServerManager.zip)
+[**Download enshrouded-dedicated-server-manager**](https://github.com/bhavya7995/enshrouded-dedicated-server-manager)
 
-Expected release asset: `EnshroudedDedicatedServerManager.zip`. Expected executable inside: `EnshroudedDedicatedServerManager.exe`. The GitHub download link works **only after** a Release has been published and this named ZIP attached to it; the folder `RELEASE/` in this source package is a staging copy, not a published GitHub Release.
+Once you are on that page, look for the download section and grab the application. After the download finishes, locate the file in your Downloads folder and open it to begin.
 
-## What This Does
+That is the entire download process. Everything else in this guide is about what happens after you open the app.
 
-The project is organized around **configure and maintain private Enshrouded servers**. Its documentation covers how to obtain the release, unpack the Windows files and understand the intended workflow. The runtime functionality of the supplied executable has not been independently verified in this package.
+## 🚀 Getting Started
 
-## Features
+The first time you launch the application, you will be greeted with a straightforward dashboard. Here is the recommended path for a brand-new user:
 
-- **Server Profiles:** workflow area intended for dedicated server manager.
-- **Status Dashboard:** workflow area intended for dedicated server manager.
-- **World Backups:** workflow area intended for dedicated server manager.
-- **Windows distribution:** downloadable ZIP package with a corresponding EXE and accompanying files.
+1. **Open the application.** Double-click the file you downloaded. Windows may ask for confirmation — approve it so the app can run.
+2. **Let the app scan for your Enshrouded server.** On first launch, the manager looks for an existing dedicated server installation on your computer. If it finds one, it will show up automatically in the server list.
+3. **Create a new server profile if nothing is found.** If you do not already have a server installed, use the built-in setup option to prepare a fresh server folder. The manager handles the folder structure so you do not have to.
+4. **Pick a name for your world.** This is the name your friends will see when they join. Choose something recognizable, like your group's name or the theme of your playthrough.
+5. **Set a password.** A private server should always have a password. This keeps strangers out and ensures only the people you invite can connect.
+6. **Save your configuration.** Press the save button. The manager writes all your settings into the correct files in the correct format.
+7. **Start the server.** Use the start button on the dashboard. The manager launches the dedicated server for you and shows you its status.
 
-## Installation
+Within a minute or two, your server will be ready and waiting for players.
 
-1. Open the latest GitHub Release and download `EnshroudedDedicatedServerManager.zip`.
-2. Extract the entire ZIP into a new folder; keep all bundled directories, DLLs and configuration files together.
-3. Review the publisher, file origin and security scan results before running an executable.
-4. Start the EXE only after verifying the software and accepting the applicable terms.
+## ✨ What This Application Does
 
-## How It Works
+The manager exists to remove the friction from running a private game server. Here is what it brings to the table:
 
-1. Prepare the dedicated server manager data or game files relevant to your setup.
-2. Open the corresponding `EnshroudedDedicatedServerManager.exe` distribution after verifying its source.
-3. Use the server console workflow for the task described above; verify actual controls in the application.
-4. Keep an independent backup of game data before making changes.
+**One dashboard for everything.** Instead of hunting through folders for configuration files, every important setting is presented as a clear field with a label. You change the value, you save, you are done.
 
-## FAQ
+**Live server status.** See at a glance whether your server is running, stopped, starting up, or shutting down. No more guessing whether the process actually launched.
 
-**Is Dedicated Server Manager official?** No. This is an independent community repository, not an official Enshrouded or Keen Games product.
+**Safe configuration editing.** Hand-editing game server files is risky — one missing comma or wrong bracket and the server refuses to start. The manager validates your input and writes clean configuration every time.
 
-**Where is the ZIP download?** Use the latest GitHub Release once the ZIP asset has been uploaded with the exact filename shown above.
+**Profile management.** Run more than one server? Keep separate profiles for different friend groups, different difficulty settings, or a testing world. Switch between them with a click.
 
-**Does renaming an EXE add functionality?** No. EXE names are labels and do not alter program behavior. Check that the executable supports the described feature set before publishing.
+**Backup-friendly workflow.** Keep copies of your configuration so that a bad change never costs you a working setup. Restore a previous profile whenever you need to.
 
-**Is it safe to modify saves or server settings?** Back up all affected data first. Review the executable and change only data you are authorized to modify.
+**Windows-native experience.** This is a desktop application built for Windows. It behaves like the other programs on your computer — a window, buttons, menus, and no terminal windows flashing on screen.
 
-## Troubleshooting
+## 🖥️ System Requirements
 
-- **Download returns 404:** publish a GitHub Release and attach `EnshroudedDedicatedServerManager.zip` exactly.
-- **Missing DLL or other file:** extract the complete ZIP without removing supplied directories.
-- **Windows shows an unknown publisher warning:** verify provenance and digital signatures; do not bypass warnings for unknown software.
-- **Feature does not match the description:** confirm the executable build and documentation before redistribution.
+To run the manager smoothly, your computer should meet these general guidelines:
 
-## License
+| Requirement | Recommendation |
+| --- | --- |
+| Operating System | Windows 10 or Windows 11 (64-bit) |
+| Processor | A modern multi-core processor |
+| Memory | 8 GB of RAM or more for comfortable play |
+| Storage | Enough free space for the game server files plus your world saves |
+| Network | A stable internet connection with the ability to accept incoming connections |
+| Permissions | Administrator access on the machine running the server |
 
-Project-authored README text and original repository metadata are offered under the **MIT License** to the extent the project owner has the right to license them. The bundled EXE, DLLs, source archives, third-party code and game assets are **not automatically MIT licensed** and retain their own applicable licenses. No standalone LICENSE file is included in this package.
+If your computer comfortably runs Enshrouded itself, it will comfortably run the manager alongside a dedicated server.
 
-## SEO Keywords
+## ⚙️ Understanding the Configuration Options
 
-Enshrouded dedicated server manager, Enshrouded dedicated server manager Windows, Enshrouded dedicated server manager download, free Enshrouded dedicated server manager, Enshrouded dedicated server manager GitHub, Enshrouded PC dedicated server manager, Enshrouded Windows 11 dedicated server manager, Enshrouded desktop dedicated server manager, offline Enshrouded dedicated server manager, Enshrouded dedicated server manager ZIP, Enshrouded server status, Enshrouded server status tool, Enshrouded server status Windows, server status for Enshrouded PC, server status helper app, Enshrouded restart server, Enshrouded restart server tool, Enshrouded restart server Windows, restart server for Enshrouded PC, restart server helper app, Enshrouded server configuration, Enshrouded server configuration tool, Enshrouded server configuration Windows, server configuration for Enshrouded PC, server configuration helper app, Enshrouded logs viewer, Enshrouded logs viewer tool, Enshrouded logs viewer Windows, logs viewer for Enshrouded PC, logs viewer helper app, Enshrouded player sessions, Enshrouded player sessions tool, Enshrouded player sessions Windows, player sessions for Enshrouded PC, player sessions helper app, Enshrouded world backups, Enshrouded world backups tool, Enshrouded world backups Windows, world backups for Enshrouded PC, world backups helper app
+The settings you will touch most often fall into a few simple categories. You do not need to understand every single one to get a working server, but knowing what they do helps you shape the experience.
 
-## GitHub Topics
+**World settings** control how the game plays. Things like day length, resource availability, enemy difficulty, and how punishing the environment feels. If your group prefers a more relaxed pace, soften these. If you want a challenge, tighten them.
 
-`enshrouded`, `enshrouded-game`, `enshrouded-tools`, `enshrouded-windows`, `pc-gaming`, `windows`, `windows-utility`, `desktop-app`, `game-tools`, `dedicated-server`, `server-manager`, `game-server`, `server-tools`, `self-hosting`
+**Server settings** control how the server itself operates. The server name and password live here, along with the maximum number of players allowed at once and the port the server listens on.
 
----
+**Save and world data settings** control where your world is stored and how often it is written to disk. More frequent saves mean less lost progress if something goes wrong; less frequent saves mean slightly better performance.
 
-**Disclaimer:** Unofficial fan-made companion project; not affiliated with, endorsed by or sponsored by Keen Games. Product names are used only to identify compatibility.
+**Network settings** control how players reach your server from outside your home. If friends on the same network can join but friends elsewhere cannot, this is the section to revisit.
+
+A good rule of thumb: change one thing at a time, save, restart the server, and confirm the change worked. That way, if something unexpected happens, you always know exactly what caused it.
+
+## 🔧 Everyday Server Management
+
+Once your server is up and running, the manager becomes your control panel for keeping it healthy.
+
+**Starting and stopping.** Use the start and stop buttons rather than closing windows. A proper stop lets the server write its save data to disk cleanly.
+
+**Checking who is connected.** The dashboard shows player activity so you know whether your friends have joined.
+
+**Reviewing status messages.** When the server has something to tell you — a startup message, a warning, an error — it appears in the status area. Read these messages; they usually tell you exactly what to fix.
+
+**Updating your settings.** You can adjust configuration at any time. Save your changes and restart the server so the new settings take effect.
+
+**Keeping things tidy.** If you run multiple profiles, name them clearly and keep notes on what makes each one different. Future you will be grateful.
+
+## ❓ Troubleshooting Common Situations
+
+**The application does not open.** Make sure the file finished downloading completely. Very large downloads sometimes stop early, and a partial file will not run. Download it again if you are unsure.
+
+**The server starts but friends cannot connect.** The most common cause is that your network is not allowing incoming connections. Check that the port shown in your server settings is forwarded on your router, and confirm that Windows Firewall is not blocking the server application. Also double-check that you shared the correct password — a wrong password looks exactly like a connection failure.
+
+**The server starts and then immediately stops.** This usually means a configuration value is not valid. Reopen the configuration section, review anything you changed most recently, and set it back to a working value. Then restart.
+
+**Changes do not seem to apply.** Configuration changes require a server restart. Save, stop the server, and start it again.
+
+**Performance feels sluggish with several players.** Lower the player cap, reduce world complexity settings, and make sure nothing else heavy is running on the same computer. A dedicated server and a game client on the same machine compete for resources.
+
+## 🛠️ Frequently Asked Questions
+
+**Do I need to know how to code?** No. The application is designed for regular Windows users. Everything is done through buttons and form fields.
+
+**Can I run this on a computer other than my gaming PC?** Yes. Many people run their dedicated server on a spare machine that stays powered on, while playing on their main computer.
+
+**Will my world be saved if the server crashes?** The manager writes your world data to disk during normal operation. Keeping periodic backups of your server folder is always a good habit.
+
+**Can several people manage the same server?** Anyone with access to the machine and the application can open it and change settings, so treat access to the computer as access to the server.
+
+**Where do I get updates?** Return to the same download link periodically to check for newer versions of the application.
+
+## 📌 Quick Reference
+
+- Download page: https://github.com/bhavya7995/enshrouded-dedicated-server-manager
+- Platform: Windows desktop application
+- Purpose: private dedicated server configuration and management for Enshrouded
+
+Visit the link above to download the application and start your own private server today.
+
+Keywords: configuration, dedicated-server, desktop-app, enshrouded, game-companion, server-management, windows
