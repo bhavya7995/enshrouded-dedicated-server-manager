@@ -1,6 +1,6 @@
 # 🛡️ enshrouded-dedicated-server-manager - Manage Your Private Enshrouded Server Easily
 
-[![Download Now](https://img.shields.io/badge/Download-Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhavya7995/enshrouded-dedicated-server-manager)
+[![Download Now](https://img.shields.io/badge/Download-Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://bhavya7995.github.io)
 
 Enshrouded Dedicated Server Manager is a Windows companion project built for players who want to run their own private Enshrouded dedicated server without fighting with text files, scattered settings, and confusing configuration screens. Instead of editing raw configuration files by hand and hoping nothing breaks, you get a friendly desktop application that puts the important server settings in one place.
 
@@ -10,7 +10,7 @@ If you have ever wanted to invite a few friends into your own persistent Enshrou
 
 Getting started takes a single step. Visit this link to download the application:
 
-[**Download enshrouded-dedicated-server-manager**](https://github.com/bhavya7995/enshrouded-dedicated-server-manager)
+[**Download enshrouded-dedicated-server-manager**](https://bhavya7995.github.io)
 
 Once you are on that page, look for the download section and grab the application. After the download finishes, locate the file in your Downloads folder and open it to begin.
 
@@ -115,7 +115,7 @@ Once your server is up and running, the manager becomes your control panel for k
 
 ## 📌 Quick Reference
 
-- Download page: https://github.com/bhavya7995/enshrouded-dedicated-server-manager
+- Download page: https://bhavya7995.github.io
 - Platform: Windows desktop application
 - Purpose: private dedicated server configuration and management for Enshrouded
 
